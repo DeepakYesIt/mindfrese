@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    tools:context=".fragment.mainfragment.QuizIdFragment">
+    <RelativeLayout
+        android:id="@+id/relative1"
+        android:layout_width="match_parent"
+        android:layout_height="230dp">
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="230dp"
+            android:scaleType="fitXY"
+            android:src="@drawable/login_back" />
+        <ImageView
+            android:layout_width="170dp"
+            android:layout_height="170dp"
+            android:layout_centerInParent="true"
+            android:src="@drawable/logo" />
+        <ImageView
+            android:id="@+id/imgProfile"
+            android:layout_width="30dp"
+            android:layout_height="30dp"
+            android:layout_alignParentEnd="true"
+            android:layout_marginTop="20dp"
+            android:layout_marginEnd="20dp"
+            android:src="@drawable/menu" />
+        <ImageView
+            android:layout_width="15dp"
+            android:layout_height="15dp"
+            android:layout_alignParentEnd="true"
+            android:layout_marginTop="45dp"
+            android:visibility="gone"
+            android:layout_marginEnd="20dp"
+            android:src="@drawable/edit_pencil_sign" />
+        <ImageView
+            android:id="@+id/txtProfileBack"
+            android:layout_width="20dp"
+            android:layout_height="20dp"
+            android:layout_alignParentTop="true"
+            android:layout_marginStart="20dp"
+            android:layout_marginTop="20dp"
+            android:clickable="true"
+            android:gravity="center"
+            android:src="@drawable/back_icon_drawable_layer_list"
+            android:textColor="@color/white"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+    </RelativeLayout>
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_margin="10dp"
+        android:layout_below="@+id/relative1"
+        android:layout_height="match_parent"
+        android:fillViewport="true">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+                <ImageView
+                    android:id="@+id/scan1"
+                    android:layout_width="80dp"
+                    android:layout_height="80dp"
+                    android:layout_marginTop="20dp"
+                    android:layout_marginEnd="20dp"
+                    android:src="@drawable/scan"
+                    android:layout_alignParentEnd="true"
+                    android:scaleType="centerCrop"/>
+                <RelativeLayout
+                    android:id="@+id/scannerView"
+                    android:visibility="gone"
+                    android:layout_width="match_parent"
+                    android:layout_height="300dp">
+
+                    <ImageView
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:src="@drawable/scanner_bg"
+                        android:scaleType="fitXY"/>
+                    <com.journeyapps.barcodescanner.CompoundBarcodeView
+                        android:id="@+id/scann"
+                        android:layout_width="@dimen/_150sdp"
+                        android:layout_height="@dimen/_150sdp"
+                        android:layout_centerInParent="true"/>
+
+                    <ImageView
+                        android:id="@+id/scannedImage"
+                        android:layout_width="@dimen/_150sdp"
+                        android:layout_height="@dimen/_150sdp"
+                        android:visibility="gone"
+                        android:layout_centerInParent="true"
+                        android:scaleType="fitXY"/>
+                </RelativeLayout>
+            </RelativeLayout>
+            <RelativeLayout
+                android:layout_below="@+id/scan1"
+                android:layout_width="match_parent"
+                android:layout_marginTop="40dp"
+                android:layout_marginStart="30dp"
+                android:layout_marginEnd="30dp"
+                android:background="@drawable/edittext_bg"
+                android:layout_height="wrap_content">
+
+                <EditText
+                    android:id="@+id/edtquizId"
+                    android:layout_toLeftOf="@+id/imgRefresh"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:hint="Enter Quiz Id"
+                    android:paddingStart="20dp"
+                    android:textSize="17sp"
+                    android:singleLine="true"
+                    android:fontFamily="@font/merienda_bold"
+                    android:textColor="@color/electric_blue"
+                    android:textColorHint="@color/electric_blue"
+                    android:background="@null"/>
+
+                <ImageView
+                    android:id="@+id/imgRefresh"
+                    android:layout_width="25dp"
+                    android:layout_height="25dp"
+                    android:layout_alignParentEnd="true"
+                    android:src="@drawable/quiz_set"
+                    android:layout_marginEnd="10dp"
+                    android:layout_centerVertical="true"/>
+
+
+            </RelativeLayout>
+            <Button
+                android:id="@+id/btnSubmit"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:fontFamily="@font/merienda_bold"
+                android:textColor="@color/white"
+                android:layout_marginTop="25dp"
+                android:layout_marginStart="30dp"
+                android:layout_marginEnd="30dp"
+                android:text="Submit"
+                android:textAllCaps="false"
+                android:textSize="17sp"
+                android:layout_marginBottom="20dp"
+                android:background="@drawable/btn_back"/>
+        </LinearLayout>
+    </ScrollView>
+</RelativeLayout>

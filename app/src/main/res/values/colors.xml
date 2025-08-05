@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#6200EE</color>
+    <color name="colorPrimaryDark">#3700B3</color>
+    <color name="colorAccent">#03DAC5</color>
+    <color name="white">#FFFFFF</color>
+    <color name="electric_blue">#3947FF</color>
+    <color name="sapphire_blue">#0f52ba</color>
+    <color name="baby_blue">#89CFF0</color>
+    <color name="black">#000000</color>
+    <color name="textColorGray">#939393</color>
+    <color name="splash_cokor">#2C45EF</color>
+
+
+    <!-- dots inactive colors -->
+    <color name="dot_dark_screen1">#939393</color>
+    <color name="dot_dark_screen2">#939393</color>
+    <color name="dot_dark_screen3">#939393</color>
+    <color name="dot_dark_screen4">#939393</color>
+    <color name="dot_dark_screen5">#939393</color>
+
+    <!-- dots active colors -->
+    <color name="dot_light_screen_1">#000000</color>
+    <color name="dot_light_screen_2">#000000</color>
+    <color name="dot_light_screen_3">#000000</color>
+    <color name="dot_light_screen_4">#000000</color>
+    <color name="dot_light_screen_5">#000000</color>
+
+    <array name="array_dot_active">
+        <item>@color/dot_light_screen_1</item>
+        <item>@color/dot_light_screen_2</item>
+        <item>@color/dot_light_screen_3</item>
+        <item>@color/dot_light_screen_4</item>
+        <item>@color/dot_light_screen_5</item>
+    </array>
+
+    <array name="array_dot_inactive">
+        <item>@color/dot_dark_screen1</item>
+        <item>@color/dot_dark_screen2</item>
+        <item>@color/dot_dark_screen3</item>
+        <item>@color/dot_dark_screen4</item>
+        <item>@color/dot_dark_screen5</item>
+    </array>
+</resources>
+
+
+    <!--
+
+    <color name="electric_blue">#0892d0</color>
+    -->

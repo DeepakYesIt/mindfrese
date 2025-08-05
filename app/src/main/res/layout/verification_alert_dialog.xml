@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:background="@color/white"
+    android:id="@+id/custom_dialog">
+
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="320dp">
+
+        <TextView
+            android:id="@+id/txtFirst"
+            android:layout_alignParentTop="true"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:textSize="15sp"
+            android:gravity="center"
+            android:fontFamily="@font/merienda_bold"
+            android:background="@color/baby_blue"
+            android:textColor="@color/white"
+            android:text="Verification Code"/>
+
+        <TextView
+            android:id="@+id/txtSecond"
+            android:layout_below="@+id/txtFirst"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="13sp"
+            android:layout_marginTop="10dp"
+            android:gravity="center"
+            android:fontFamily="@font/merienda_regular"
+            android:text="We have sent a one-time verification code"/>
+
+        <TextView
+            android:id="@+id/txtThird"
+            android:layout_below="@+id/txtSecond"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="13sp"
+            android:gravity="center"
+            android:fontFamily="@font/merienda_regular"
+            android:text="to your phone/email please enter below"/>
+        
+
+           <LinearLayout
+               android:layout_below="@+id/txtThird"
+               android:id="@+id/linearL1"
+               android:layout_width="match_parent"
+               android:layout_height="wrap_content"
+               android:gravity="center"
+               android:layout_marginTop="20dp"
+               android:orientation="horizontal">
+
+               <in.aabhasjindal.otptextview.OtpTextView
+                   android:id="@+id/otp_view"
+                   android:layout_width="wrap_content"
+                   android:layout_height="45dp"
+                   app:height="40dp"
+                   app:width="40dp"
+                   app:bar_height="2dp"
+                   app:length="4"
+                   app:hide_otp="true"
+                   app:bar_enabled="true"
+                   app:hide_otp_drawable="@drawable/otp_drawable_layerlist"
+                   app:otp_box_background="@drawable/otp_bg"
+                   app:bar_active_color="@color/sapphire_blue"
+                   app:bar_inactive_color="@color/sapphire_blue"
+                   app:otp_text_size="18dp">
+                   <requestFocus/>
+               </in.aabhasjindal.otptextview.OtpTextView>
+           </LinearLayout>
+
+
+        <TextView
+            android:id="@+id/txtResend"
+            android:layout_below="@+id/linearL1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="13sp"
+            android:layout_marginTop="20dp"
+            android:gravity="center"
+            android:layout_alignParentEnd="true"
+            android:drawablePadding="10dp"
+            android:layout_marginEnd="40dp"
+            android:drawableStart="@drawable/resend_drawable_layerlist"
+            android:textColor="@color/textColorGray"
+            android:text="Resend OTP"/>
+
+
+        <LinearLayout
+            android:layout_below="@+id/txtResend"
+            android:layout_width="match_parent"
+            android:layout_height="90dp"
+            android:orientation="vertical">
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="40dp"
+                android:layout_marginTop="30dp"
+                android:layout_marginBottom="20dp"
+                android:orientation="horizontal"
+                android:weightSum="2">
+                <TextView
+                    android:id="@+id/btnNo"
+                    android:layout_width="0dp"
+                    android:layout_height="40dp"
+                    android:layout_weight="1"
+                    android:textColor="@color/black"
+                    android:text="Back"
+                    android:gravity="center"
+                    android:fontFamily="@font/merienda_regular"
+                    android:background="@drawable/dialog_button_background"
+                    android:textAllCaps="false"
+                    android:layout_marginStart="20dp"
+                    android:layout_marginEnd="5dp"
+                    />
+                <TextView
+                    android:id="@+id/btnYes"
+                    android:layout_width="0dp"
+                    android:layout_height="40dp"
+                    android:layout_weight="1"
+                    android:gravity="center"
+                    android:fontFamily="@font/merienda_regular"
+                    android:background="@drawable/dialog_button_background2"
+                    android:text="Submit"
+                    android:textColor="@color/white"
+                    android:textAllCaps="false"
+                    android:layout_marginStart="5dp"
+                    android:layout_marginEnd="20dp" />
+            </LinearLayout>
+        </LinearLayout>
+    </RelativeLayout>
+</RelativeLayout>

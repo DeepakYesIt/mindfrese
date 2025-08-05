@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "342310036762",
+    "project_id": "mind-freeze-a6763",
+    "storage_bucket": "mind-freeze-a6763.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:342310036762:android:48e755a52b36ce83ecb8a3",
+        "android_client_info": {
+          "package_name": "com.mindfreeze.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAo5Z3MaeUzVVnquwiHLc5BJbsDeNbaZX0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

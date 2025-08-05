@@ -1,0 +1,64 @@
+<resources>
+    <string name="app_name">Mind Freeze</string>
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+    <string name="title_activity_calendar">CalendarActivity</string>
+    <string name="january">January</string>
+    <string name="february">February</string>
+    <string name="march">March</string>
+    <string name="april">April</string>
+    <string name="may">May</string>
+    <string name="june">June</string>
+    <string name="july">July</string>
+    <string name="august">August</string>
+    <string name="september">September</string>
+    <string name="october">October</string>
+    <string name="november">November</string>
+    <string name="december">December</string>
+    <string name="tab_text_1">Tab 1</string>
+    <string name="tab_text_2">Tab 2</string>
+    <string name="noevent">NO UPCOMMING \n EVENTS</string>
+    <string name="attended">Attended</string>
+    <string name="dialog_ok">OK</string>
+    <string name="start">Let\'s get Started:</string>
+    <string name="first">In order to participate you must use your device’s camera to scan the Quiz QR
+code or type the code in manually.</string>
+    <string name="second">After scanning the Quiz QR code your device will become a virtual response
+keypad that you will use to select your answers from the questions that are
+displayed on the projection screen.</string>
+    <string name="third">After each question, your possible answers will appear. Each question is worth a
+maximum of 1000 points and you will have a certain amount of time to select you
+answers.</string>
+    <string name="four">The faster you select your answer, the more points you will receive. The longer
+you take to select your answer, the less points you will receive.</string>
+    <string name="five">As long as there’s time, it is possible to change your answers. However, changing
+your answers may result in less points for that question if you wait too long.</string>
+    <string name="six">Once the show starts you cannot close the app. If you do, all points will be lost
+and you cannot re-enter an ongoing show.</string>
+
+    <string name="next">NEXT</string>
+    <string name="skip">SKIP</string>
+    <string name="gotit">GOT IT</string>
+
+    <string name="open">Open</string>
+    <string name="close">Close</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="do_you_want_to_logout">Do you want to logout?</string>
+
+    <string-array name="month_names">
+        <item>January</item>
+        <item>February</item>
+        <item>March</item>
+        <item>April</item>
+        <item>May</item>
+        <item>June</item>
+        <item>July</item>
+        <item>August</item>
+        <item>September</item>
+        <item>October</item>
+        <item>November</item>
+        <item>December</item>
+    </string-array>
+
+</resources>
